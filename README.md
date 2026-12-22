@@ -428,6 +428,7 @@ WebGPU enables modern GPU rendering and compute capabilities in the browser.
 * **[WebGPU Samples](https://webgpu.github.io/webgpu-samples/)** — Browser-based WebGPU examples.
 * **[WebGPU Fundamentals](https://webgpufundamentals.org/)** — Educational WebGPU resources.
 * **[WebGPU Specification](https://gpuweb.github.io/gpuweb/)** — GPU for the Web specification.
+* **[WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds)** - MIT-licensed WebGPU module for adding a volumetric sky to a canvas, with WGSL source for clouds and lightning.
 
 ---
 
