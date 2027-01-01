@@ -239,6 +239,7 @@ Useful resources:
 * **[Poly Haven](https://polyhaven.com/textures)**
 * **[ambientCG](https://ambientcg.com/)**
 * **[CGBookcase](https://www.cgbookcase.com/textures)**
+* **[Normal Map Desk](https://normalmapdesk.com/opengl-vs-directx/)** — Compare OpenGL and DirectX normal maps under the same light and check whether to invert the green channel.
 
 When using normal maps on the Web, ensure the texture encoding and color-space handling are appropriate for the rendering engine.
 
